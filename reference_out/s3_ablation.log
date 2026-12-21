@@ -1,0 +1,32 @@
+All features (LightGBM) {'k': 51, 'cv_f1': 1.0, 'cv_sd': 0.0, 'hold_f1': 1.0, 'hold_recall': 1.0, 'hold_fpr': np.float64(0.0), 'fp': 0, 'fn': 0}
+URL features only {'k': 23, 'cv_f1': 0.9999, 'cv_sd': 4e-05, 'hold_f1': 0.99985, 'hold_recall': 0.9997, 'hold_fpr': np.float64(0.0), 'fp': 0, 'fn': 6}
+Content features only {'k': 28, 'cv_f1': 0.99762, 'cv_sd': 0.0003, 'hold_f1': 0.99809, 'hold_recall': 0.99777, 'hold_fpr': np.float64(0.11865), 'fp': 32, 'fn': 45}
+All minus 3 engineered scores {'k': 48, 'cv_f1': 0.99983, 'cv_sd': 2e-05, 'hold_f1': 0.99985, 'hold_recall': 0.9998, 'hold_fpr': np.float64(0.00742), 'fp': 2, 'fn': 4}
+URL only minus 3 scores {'k': 20, 'cv_f1': 0.99687, 'cv_sd': 0.00025, 'hold_f1': 0.99729, 'hold_recall': 0.9951, 'hold_fpr': np.float64(0.03708), 'fp': 10, 'fn': 99}
+Only URLSimilarityIndex {'k': 1, 'cv_f1': 0.99612, 'cv_sd': 0.00023, 'hold_f1': 0.996, 'hold_recall': 0.99203, 'hold_fpr': np.float64(0.0), 'fp': 0, 'fn': 161}
+Only LineOfCode {'k': 1, 'cv_f1': 0.95453, 'cv_sd': 0.00123, 'hold_f1': 0.95629, 'hold_recall': 0.94596, 'hold_fpr': np.float64(2.42862), 'fp': 655, 'fn': 1091}
+Only IsHTTPS {'k': 1, 'cv_f1': 0.67277, 'cv_sd': 0.00176, 'hold_f1': 0.67657, 'hold_recall': 0.51122, 'hold_fpr': np.float64(0.0), 'fp': 0, 'fn': 9868}
+All features (LogReg) {'k': 51, 'cv_f1': 0.99991, 'cv_sd': 3e-05, 'hold_f1': 0.99995, 'hold_recall': 0.9999, 'hold_fpr': np.float64(0.0), 'fp': 0, 'fn': 2}
+All minus 3 scores (LogReg) {'k': 48, 'cv_f1': 0.99976, 'cv_sd': 0.00012, 'hold_f1': 0.9998, 'hold_recall': 0.99975, 'hold_fpr': np.float64(0.01112), 'fp': 3, 'fn': 5}
+URLSimilarityIndex    1.334918e+06
+IsHTTPS               1.436874e+04
+LineOfCode            5.026073e+03
+NoOfSubDomain         8.654074e+01
+LetterRatioInURL      3.202172e+01
+NoOfExternalRef       6.331191e+00
+NoOfImage             5.837892e+00
+LargestLineLength     4.382243e+00
+URLCharProb           4.109941e+00
+NoOfSelfRef           3.838225e+00
+dtype: float64
+remove 0 1.0 1.0 0.0
+remove 1 0.9999 0.99985 0.0037
+remove 2 0.99958 0.99936 0.0148
+remove 3 0.99903 0.99861 0.0408
+remove 4 0.99911 0.99871 0.0371
+remove 5 0.99861 0.99817 0.0704
+remove 6 0.99856 0.99822 0.0816
+remove 7 0.99849 0.99827 0.0964
+remove 8 0.99827 0.99772 0.089
+remove 9 0.99807 0.99787 0.1298
+remove 10 0.99767 0.99698 0.1224

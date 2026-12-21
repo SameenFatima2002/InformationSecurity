@@ -1,0 +1,36 @@
+Majority class: cvF1=0.00000 holdF1=0.00000 FP/FN=0/20189 ms/1k=0.0 [1s]
+Logistic regression: cvF1=0.99991 holdF1=0.99995 FP/FN=0/2 ms/1k=0.3 [2s]
+Decision tree: cvF1=1.00000 holdF1=1.00000 FP/FN=0/0 ms/1k=0.1 [3s]
+Naive Bayes: cvF1=0.99903 holdF1=0.99896 FP/FN=40/2 ms/1k=0.4 [1s]
+KNN (30k train): cvF1=0.99835 holdF1=0.99856 FP/FN=3/55 ms/1k=59.5 [29s]
+SVM-RBF (30k train): cvF1=0.99991 holdF1=0.99990 FP/FN=1/3 ms/1k=18.1 [14s]
+Random forest: cvF1=1.00000 holdF1=0.99998 FP/FN=0/1 ms/1k=2.1 [33s]
+XGBoost: cvF1=0.99999 holdF1=1.00000 FP/FN=0/0 ms/1k=0.3 [5s]
+LightGBM: cvF1=1.00000 holdF1=1.00000 FP/FN=0/0 ms/1k=0.8 [7s]
+MLP: cvF1=0.99993 holdF1=0.99993 FP/FN=0/3 ms/1k=0.9 [26s]
+  tune Random forest {'n_estimators': 100, 'min_samples_leaf': 2, 'max_features': 'sqrt', 'max_depth': 20} 0.99997
+  tune Random forest {'n_estimators': 100, 'min_samples_leaf': 1, 'max_features': 'sqrt', 'max_depth': None} 0.99997
+  tune Random forest {'n_estimators': 200, 'min_samples_leaf': 2, 'max_features': 0.5, 'max_depth': None} 1.0
+  tune Random forest {'n_estimators': 200, 'min_samples_leaf': 2, 'max_features': 'sqrt', 'max_depth': 20} 0.99997
+  tune Random forest {'n_estimators': 100, 'min_samples_leaf': 1, 'max_features': 0.5, 'max_depth': None} 1.0
+  tune Random forest {'n_estimators': 200, 'min_samples_leaf': 1, 'max_features': 'sqrt', 'max_depth': 20} 0.99997
+Random forest (tuned): cvF1=0.99999 holdF1=1.00000 FP/FN=0/0 ms/1k=3.2 [106s]
+  tune XGBoost {'subsample': 0.7, 'n_estimators': 300, 'max_depth': 8, 'learning_rate': 0.05, 'colsample_bytree': 0.6} 1.0
+  tune XGBoost {'subsample': 0.7, 'n_estimators': 300, 'max_depth': 4, 'learning_rate': 0.05, 'colsample_bytree': 0.6} 1.0
+  tune XGBoost {'subsample': 1.0, 'n_estimators': 300, 'max_depth': 6, 'learning_rate': 0.3, 'colsample_bytree': 0.8} 1.0
+  tune XGBoost {'subsample': 0.85, 'n_estimators': 300, 'max_depth': 6, 'learning_rate': 0.3, 'colsample_bytree': 1.0} 0.99997
+  tune XGBoost {'subsample': 0.85, 'n_estimators': 200, 'max_depth': 8, 'learning_rate': 0.3, 'colsample_bytree': 1.0} 0.99997
+  tune XGBoost {'subsample': 0.85, 'n_estimators': 200, 'max_depth': 6, 'learning_rate': 0.05, 'colsample_bytree': 1.0} 0.99997
+XGBoost (tuned): cvF1=0.99999 holdF1=1.00000 FP/FN=0/0 ms/1k=1.1 [14s]
+  tune LightGBM {'subsample': 0.7, 'num_leaves': 63, 'n_estimators': 300, 'learning_rate': 0.05, 'colsample_bytree': 0.6} 1.0
+  tune LightGBM {'subsample': 0.7, 'num_leaves': 63, 'n_estimators': 100, 'learning_rate': 0.05, 'colsample_bytree': 0.6} 1.0
+  tune LightGBM {'subsample': 1.0, 'num_leaves': 63, 'n_estimators': 200, 'learning_rate': 0.2, 'colsample_bytree': 0.8} 1.0
+  tune LightGBM {'subsample': 0.85, 'num_leaves': 63, 'n_estimators': 200, 'learning_rate': 0.2, 'colsample_bytree': 1.0} 1.0
+  tune LightGBM {'subsample': 0.85, 'num_leaves': 31, 'n_estimators': 300, 'learning_rate': 0.2, 'colsample_bytree': 1.0} 1.0
+  tune LightGBM {'subsample': 0.85, 'num_leaves': 31, 'n_estimators': 200, 'learning_rate': 0.05, 'colsample_bytree': 1.0} 1.0
+LightGBM (tuned): cvF1=1.00000 holdF1=1.00000 FP/FN=0/0 ms/1k=4.9 [24s]
+  tune MLP {'learning_rate_init': 0.01, 'hidden_layer_sizes': (64, 64, 32), 'alpha': 0.001} 0.99988
+  tune MLP {'learning_rate_init': 0.003, 'hidden_layer_sizes': (32,), 'alpha': 0.0001} 0.99974
+  tune MLP {'learning_rate_init': 0.01, 'hidden_layer_sizes': (32,), 'alpha': 0.001} 0.99985
+  tune MLP {'learning_rate_init': 0.001, 'hidden_layer_sizes': (128, 64), 'alpha': 0.001} 0.99936
+MLP (tuned): cvF1=0.99993 holdF1=0.99998 FP/FN=0/1 ms/1k=1.3 [40s]

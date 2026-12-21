@@ -1,0 +1,85 @@
+{
+ "name": "XGBoost (tuned)",
+ "params": {
+  "subsample": 0.7,
+  "n_estimators": 300,
+  "max_depth": 8,
+  "learning_rate": 0.05,
+  "colsample_bytree": 0.6
+ },
+ "cv": [
+  {
+   "f1": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "accuracy": 1.0,
+   "mcc": 1.0,
+   "fpr": 0.0,
+   "fp": 0,
+   "fn": 0,
+   "roc_auc": 1.0,
+   "pr_auc": 1.0
+  },
+  {
+   "f1": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "accuracy": 1.0,
+   "mcc": 1.0,
+   "fpr": 0.0,
+   "fp": 0,
+   "fn": 0,
+   "roc_auc": 1.0,
+   "pr_auc": 1.0
+  },
+  {
+   "f1": 0.999938080495356,
+   "precision": 1.0,
+   "recall": 0.9998761686582874,
+   "accuracy": 0.9999469875685848,
+   "mcc": 0.9998917407098772,
+   "fpr": 0.0,
+   "fp": 0,
+   "fn": 2,
+   "roc_auc": 1.0,
+   "pr_auc": 1.0
+  },
+  {
+   "f1": 0.9999690412061546,
+   "precision": 1.0,
+   "recall": 0.9999380843291437,
+   "accuracy": 0.9999734937842925,
+   "mcc": 0.9999458693113537,
+   "fpr": 0.0,
+   "fp": 0,
+   "fn": 1,
+   "roc_auc": 1.0,
+   "pr_auc": 1.0
+  },
+  {
+   "f1": 0.9999690431229298,
+   "precision": 1.0,
+   "recall": 0.9999380881624567,
+   "accuracy": 0.9999734944868532,
+   "mcc": 0.9999458712280251,
+   "fpr": 0.0,
+   "fp": 0,
+   "fn": 1,
+   "roc_auc": 1.0,
+   "pr_auc": 1.0
+  }
+ ],
+ "hold": {
+  "f1": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "accuracy": 1.0,
+  "mcc": 1.0,
+  "fpr": 0.0,
+  "fp": 0,
+  "fn": 0,
+  "roc_auc": 1.0,
+  "pr_auc": 1.0,
+  "ms_per_1k": 4.817928709301263
+ }
+}

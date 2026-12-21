@@ -1,0 +1,36 @@
+skip Majority class
+skip Logistic regression
+skip Decision tree
+skip Naive Bayes
+skip KNN (30k train)
+skip SVM-RBF (30k train)
+skip Random forest
+skip XGBoost
+skip LightGBM
+skip MLP
+  tune Random forest {'n_estimators': 100, 'min_samples_leaf': 2, 'max_features': 'sqrt', 'max_depth': 20} 0.99997
+  tune Random forest {'n_estimators': 100, 'min_samples_leaf': 1, 'max_features': 'sqrt', 'max_depth': None} 0.99997
+  tune Random forest {'n_estimators': 200, 'min_samples_leaf': 2, 'max_features': 0.5, 'max_depth': None} 1.0
+  tune Random forest {'n_estimators': 200, 'min_samples_leaf': 2, 'max_features': 'sqrt', 'max_depth': 20} 0.99997
+  tune Random forest {'n_estimators': 100, 'min_samples_leaf': 1, 'max_features': 0.5, 'max_depth': None} 1.0
+  tune Random forest {'n_estimators': 200, 'min_samples_leaf': 1, 'max_features': 'sqrt', 'max_depth': 20} 0.99997
+skip Random forest (tuned)
+  tune XGBoost {'subsample': 0.7, 'n_estimators': 300, 'max_depth': 8, 'learning_rate': 0.05, 'colsample_bytree': 0.6} 1.0
+  tune XGBoost {'subsample': 0.7, 'n_estimators': 300, 'max_depth': 4, 'learning_rate': 0.05, 'colsample_bytree': 0.6} 1.0
+  tune XGBoost {'subsample': 1.0, 'n_estimators': 300, 'max_depth': 6, 'learning_rate': 0.3, 'colsample_bytree': 0.8} 1.0
+  tune XGBoost {'subsample': 0.85, 'n_estimators': 300, 'max_depth': 6, 'learning_rate': 0.3, 'colsample_bytree': 1.0} 0.99997
+  tune XGBoost {'subsample': 0.85, 'n_estimators': 200, 'max_depth': 8, 'learning_rate': 0.3, 'colsample_bytree': 1.0} 0.99997
+  tune XGBoost {'subsample': 0.85, 'n_estimators': 200, 'max_depth': 6, 'learning_rate': 0.05, 'colsample_bytree': 1.0} 0.99997
+skip XGBoost (tuned)
+  tune LightGBM {'subsample': 0.7, 'num_leaves': 63, 'n_estimators': 300, 'learning_rate': 0.05, 'colsample_bytree': 0.6} 1.0
+  tune LightGBM {'subsample': 0.7, 'num_leaves': 63, 'n_estimators': 100, 'learning_rate': 0.05, 'colsample_bytree': 0.6} 1.0
+  tune LightGBM {'subsample': 1.0, 'num_leaves': 63, 'n_estimators': 200, 'learning_rate': 0.2, 'colsample_bytree': 0.8} 1.0
+  tune LightGBM {'subsample': 0.85, 'num_leaves': 63, 'n_estimators': 200, 'learning_rate': 0.2, 'colsample_bytree': 1.0} 1.0
+  tune LightGBM {'subsample': 0.85, 'num_leaves': 31, 'n_estimators': 300, 'learning_rate': 0.2, 'colsample_bytree': 1.0} 1.0
+  tune LightGBM {'subsample': 0.85, 'num_leaves': 31, 'n_estimators': 200, 'learning_rate': 0.05, 'colsample_bytree': 1.0} 1.0
+skip LightGBM (tuned)
+  tune MLP {'learning_rate_init': 0.01, 'hidden_layer_sizes': (64, 64, 32), 'alpha': 0.001} 0.99988
+  tune MLP {'learning_rate_init': 0.003, 'hidden_layer_sizes': (32,), 'alpha': 0.0001} 0.99974
+  tune MLP {'learning_rate_init': 0.01, 'hidden_layer_sizes': (32,), 'alpha': 0.001} 0.99985
+  tune MLP {'learning_rate_init': 0.001, 'hidden_layer_sizes': (128, 64), 'alpha': 0.001} 0.99936
+skip MLP (tuned)

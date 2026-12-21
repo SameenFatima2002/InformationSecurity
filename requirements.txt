@@ -1,0 +1,10 @@
+# Minimum versions. The reference run used Python 3.13, pandas 3.0, scikit-learn 1.9,
+# XGBoost 3.4, LightGBM 4.7, SHAP 0.54. Python 3.11 / 3.12 / 3.13 all work.
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+xgboost>=2.0
+lightgbm>=4.0
+shap>=0.45
+matplotlib>=3.8

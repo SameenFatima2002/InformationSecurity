@@ -1,0 +1,9 @@
+{'group': '.com', 'pages': 112554, 'phish_pct': 38.88711196403504, 'seen_f1': 1.0, 'unseen_f1': 0.999977152257357, 'unseen_fp': 0, 'unseen_fn': 2, 'unseen_notld_f1': 0.999977152257357, 'notld_fp': 0, 'notld_fn': 2}
+{'group': '.org', 'pages': 18793, 'phish_pct': 12.073644442079498, 'seen_f1': 1.0, 'unseen_f1': 1.0, 'unseen_fp': 0, 'unseen_fn': 0, 'unseen_notld_f1': 1.0, 'notld_fp': 0, 'notld_fn': 0}
+{'group': '.net', 'pages': 7097, 'phish_pct': 43.66633788924898, 'seen_f1': 1.0, 'unseen_f1': 1.0, 'unseen_fp': 0, 'unseen_fn': 0, 'unseen_notld_f1': 1.0, 'notld_fp': 0, 'notld_fn': 0}
+{'group': '.app', 'pages': 6508, 'phish_pct': 97.84880147510756, 'seen_f1': 1.0, 'unseen_f1': 1.0, 'unseen_fp': 0, 'unseen_fn': 0, 'unseen_notld_f1': 1.0, 'notld_fp': 0, 'notld_fn': 0}
+{'group': '.uk', 'pages': 6395, 'phish_pct': 5.035183737294761, 'seen_f1': 1.0, 'unseen_f1': 1.0, 'unseen_fp': 0, 'unseen_fn': 0, 'unseen_notld_f1': 1.0, 'notld_fp': 0, 'notld_fn': 0}
+{'group': '.co', 'pages': 5422, 'phish_pct': 91.5529324972335, 'seen_f1': 1.0, 'unseen_f1': 1.0, 'unseen_fp': 0, 'unseen_fn': 0, 'unseen_notld_f1': 1.0, 'notld_fp': 0, 'notld_fn': 0}
+{'group': '.io', 'pages': 4201, 'phish_pct': 89.71673411092597, 'seen_f1': 1.0, 'unseen_f1': 1.0, 'unseen_fp': 0, 'unseen_fn': 0, 'unseen_notld_f1': 1.0, 'notld_fp': 0, 'notld_fn': 0}
+{'group': '.de', 'pages': 3996, 'phish_pct': 17.167167167167165, 'seen_f1': 1.0, 'unseen_f1': 1.0, 'unseen_fp': 0, 'unseen_fn': 0, 'unseen_notld_f1': 1.0, 'notld_fp': 0, 'notld_fn': 0}
+{'group': 'Rare TLDs (<500 pages)', 'pages': 21656, 'phish_pct': 54.06815663095678, 'seen_f1': 1.0, 'unseen_f1': 1.0, 'unseen_fp': 0, 'unseen_fn': 0, 'unseen_notld_f1': 1.0, 'notld_fp': 0, 'notld_fn': 0}
