@@ -1,0 +1,294 @@
+{
+ "table": {
+  "All features (LightGBM)": {
+   "k": 51,
+   "cv_f1": 1.0,
+   "cv_sd": 0.0,
+   "hold_f1": 1.0,
+   "hold_recall": 1.0,
+   "hold_fpr": 0.0,
+   "fp": 0,
+   "fn": 0
+  },
+  "URL features only": {
+   "k": 23,
+   "cv_f1": 0.9999009264917511,
+   "cv_sd": 4.107587493762982e-05,
+   "hold_f1": 0.9998513821460419,
+   "hold_recall": 0.9997028084600525,
+   "hold_fpr": 0.0,
+   "fp": 0,
+   "fn": 6
+  },
+  "Content features only": {
+   "k": 28,
+   "cv_f1": 0.9976153946446946,
+   "cv_sd": 0.00029817696480387876,
+   "hold_f1": 0.998092406788059,
+   "hold_recall": 0.9977710634503938,
+   "hold_fpr": 0.11865035224323323,
+   "fp": 32,
+   "fn": 45
+  },
+  "All minus 3 engineered scores": {
+   "k": 48,
+   "cv_f1": 0.9998266234683818,
+   "cv_sd": 2.4783140835787652e-05,
+   "hold_f1": 0.9998513968694274,
+   "hold_recall": 0.9998018723067017,
+   "hold_fpr": 0.007415647015202077,
+   "fp": 2,
+   "fn": 4
+  },
+  "URL only minus 3 scores": {
+   "k": 20,
+   "cv_f1": 0.9968653244075316,
+   "cv_sd": 0.0002477378893469366,
+   "hold_f1": 0.9972945468986572,
+   "hold_recall": 0.9950963395908663,
+   "hold_fpr": 0.03707823507601038,
+   "fp": 10,
+   "fn": 99
+  },
+  "Only URLSimilarityIndex": {
+   "k": 1,
+   "cv_f1": 0.9961152307999541,
+   "cv_sd": 0.0002258858406806348,
+   "hold_f1": 0.9959967178059029,
+   "hold_recall": 0.9920253603447422,
+   "hold_fpr": 0.0,
+   "fp": 0,
+   "fn": 161
+  },
+  "Only LineOfCode": {
+   "k": 1,
+   "cv_f1": 0.954529495034534,
+   "cv_sd": 0.0012270516879028487,
+   "hold_f1": 0.9562866155926093,
+   "hold_recall": 0.9459606716528803,
+   "hold_fpr": 2.42862439747868,
+   "fp": 655,
+   "fn": 1091
+  },
+  "Only IsHTTPS": {
+   "k": 1,
+   "cv_f1": 0.672767223703109,
+   "cv_sd": 0.0017587313727281484,
+   "hold_f1": 0.6765650606358571,
+   "hold_recall": 0.511218980633018,
+   "hold_fpr": 0.0,
+   "fp": 0,
+   "fn": 9868
+  },
+  "All features (LogReg)": {
+   "k": 51,
+   "cv_f1": 0.9999071182507102,
+   "cv_sd": 2.7694673902052295e-05,
+   "hold_f1": 0.9999504656231425,
+   "hold_recall": 0.9999009361533508,
+   "hold_fpr": 0.0,
+   "fp": 0,
+   "fn": 2
+  },
+  "All minus 3 scores (LogReg)": {
+   "k": 48,
+   "cv_f1": 0.9997646817243859,
+   "cv_sd": 0.00011520489172562208,
+   "hold_f1": 0.9998018624925699,
+   "hold_recall": 0.9997523403833771,
+   "hold_fpr": 0.011123470522803115,
+   "fp": 3,
+   "fn": 5
+  }
+ },
+ "cumulative": [
+  {
+   "k": 0,
+   "removed": [],
+   "f1": 1.0,
+   "recall": 1.0,
+   "fpr": 0.0,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "k": 1,
+   "removed": [
+    "URLSimilarityIndex"
+   ],
+   "f1": 0.9999009312462849,
+   "recall": 0.9998514042300263,
+   "fpr": 0.0037078235076010383,
+   "fp": 1,
+   "fn": 3
+  },
+  {
+   "k": 2,
+   "removed": [
+    "URLSimilarityIndex",
+    "IsHTTPS"
+   ],
+   "f1": 0.9995788847878323,
+   "recall": 0.9993560849967804,
+   "fpr": 0.014831294030404153,
+   "fp": 4,
+   "fn": 13
+  },
+  {
+   "k": 3,
+   "removed": [
+    "URLSimilarityIndex",
+    "IsHTTPS",
+    "LineOfCode"
+   ],
+   "f1": 0.9990337206709448,
+   "recall": 0.9986131061469117,
+   "fpr": 0.04078605858361142,
+   "fp": 11,
+   "fn": 28
+  },
+  {
+   "k": 4,
+   "removed": [
+    "URLSimilarityIndex",
+    "IsHTTPS",
+    "LineOfCode",
+    "NoOfSubDomain"
+   ],
+   "f1": 0.9991080719488628,
+   "recall": 0.9987121699935608,
+   "fpr": 0.03707823507601038,
+   "fp": 10,
+   "fn": 26
+  },
+  {
+   "k": 5,
+   "removed": [
+    "URLSimilarityIndex",
+    "IsHTTPS",
+    "LineOfCode",
+    "NoOfSubDomain",
+    "LetterRatioInURL"
+   ],
+   "f1": 0.9986124876114966,
+   "recall": 0.9981673188369904,
+   "fpr": 0.07044864664441972,
+   "fp": 19,
+   "fn": 37
+  },
+  {
+   "k": 6,
+   "removed": [
+    "URLSimilarityIndex",
+    "IsHTTPS",
+    "LineOfCode",
+    "NoOfSubDomain",
+    "LetterRatioInURL",
+    "NoOfExternalRef"
+   ],
+   "f1": 0.9985630760083243,
+   "recall": 0.9982168507603151,
+   "fpr": 0.08157211716722285,
+   "fp": 22,
+   "fn": 36
+  },
+  {
+   "k": 7,
+   "removed": [
+    "URLSimilarityIndex",
+    "IsHTTPS",
+    "LineOfCode",
+    "NoOfSubDomain",
+    "LetterRatioInURL",
+    "NoOfExternalRef",
+    "NoOfImage"
+   ],
+   "f1": 0.9984889395328098,
+   "recall": 0.9982663826836397,
+   "fpr": 0.09640341119762699,
+   "fp": 26,
+   "fn": 35
+  },
+  {
+   "k": 8,
+   "removed": [
+    "URLSimilarityIndex",
+    "IsHTTPS",
+    "LineOfCode",
+    "NoOfSubDomain",
+    "LetterRatioInURL",
+    "NoOfExternalRef",
+    "NoOfImage",
+    "LargestLineLength"
+   ],
+   "f1": 0.9982654376053127,
+   "recall": 0.9977215315270692,
+   "fpr": 0.08898776418242492,
+   "fp": 24,
+   "fn": 46
+  },
+  {
+   "k": 9,
+   "removed": [
+    "URLSimilarityIndex",
+    "IsHTTPS",
+    "LineOfCode",
+    "NoOfSubDomain",
+    "LetterRatioInURL",
+    "NoOfExternalRef",
+    "NoOfImage",
+    "LargestLineLength",
+    "URLCharProb"
+   ],
+   "f1": 0.9980678721823136,
+   "recall": 0.9978701272970429,
+   "fpr": 0.12977382276603633,
+   "fp": 35,
+   "fn": 43
+  },
+  {
+   "k": 10,
+   "removed": [
+    "URLSimilarityIndex",
+    "IsHTTPS",
+    "LineOfCode",
+    "NoOfSubDomain",
+    "LetterRatioInURL",
+    "NoOfExternalRef",
+    "NoOfImage",
+    "LargestLineLength",
+    "URLCharProb",
+    "NoOfSelfRef"
+   ],
+   "f1": 0.9976703841387856,
+   "recall": 0.9969785526772005,
+   "fpr": 0.12235817575083426,
+   "fp": 33,
+   "fn": 61
+  }
+ ],
+ "gain": {
+  "URLSimilarityIndex": 1334917.8364930153,
+  "IsHTTPS": 14368.735217668116,
+  "LineOfCode": 5026.072603536954,
+  "NoOfSubDomain": 86.54074364434928,
+  "LetterRatioInURL": 32.02171978759473,
+  "NoOfExternalRef": 6.331191235005663,
+  "NoOfImage": 5.837892421973694,
+  "LargestLineLength": 4.382242541465824,
+  "URLCharProb": 4.1099409589134215,
+  "NoOfSelfRef": 3.8382246713899213
+ },
+ "gain_share": {
+  "URLSimilarityIndex": 0.9855700971808378,
+  "IsHTTPS": 0.010608439993615283,
+  "LineOfCode": 0.0037107503764571815,
+  "NoOfSubDomain": 6.389304779066794e-05,
+  "LetterRatioInURL": 2.364164191997627e-05,
+  "NoOfExternalRef": 4.674319714798154e-06,
+  "NoOfImage": 4.310117105612586e-06,
+  "LargestLineLength": 3.2354105169566157e-06,
+  "URLCharProb": 3.0343702058287696e-06,
+  "NoOfSelfRef": 2.8337620181341e-06
+ }
+}

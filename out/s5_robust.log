@@ -1,0 +1,32 @@
+fit LightGBM
+fit Random forest
+fit Logistic regression
+fit MLP
+L0 LightGBM {'f1': 1.0, 'recall': 1.0, 'precision': 1.0, 'fpr': 0.0}
+L0 Random forest {'f1': 1.0, 'recall': 1.0, 'precision': 1.0, 'fpr': 0.0}
+L0 Logistic regression {'f1': 1.0, 'recall': 0.9999, 'precision': 1.0, 'fpr': 0.0}
+L0 MLP {'f1': 0.9999, 'recall': 0.9999, 'precision': 1.0, 'fpr': 0.0}
+L1 LightGBM {'f1': 0.8292, 'recall': 1.0, 'precision': 0.7083, 'fpr': 0.3083}
+L1 Random forest {'f1': 0.9496, 'recall': 1.0, 'precision': 0.904, 'fpr': 0.0795}
+L1 Logistic regression {'f1': 0.9995, 'recall': 0.9999, 'precision': 0.9992, 'fpr': 0.0006}
+L1 MLP {'f1': 0.999, 'recall': 0.9998, 'precision': 0.9982, 'fpr': 0.0013}
+L2 LightGBM {'f1': 0.7737, 'recall': 1.0, 'precision': 0.631, 'fpr': 0.4378}
+L2 Random forest {'f1': 0.8351, 'recall': 1.0, 'precision': 0.7169, 'fpr': 0.2956}
+L2 Logistic regression {'f1': 0.998, 'recall': 0.9997, 'precision': 0.9963, 'fpr': 0.0028}
+L2 MLP {'f1': 0.9955, 'recall': 0.9997, 'precision': 0.9914, 'fpr': 0.0065}
+L3 LightGBM {'f1': 0.7462, 'recall': 0.9992, 'precision': 0.5954, 'fpr': 0.5082}
+L3 Random forest {'f1': 0.7844, 'recall': 0.999, 'precision': 0.6457, 'fpr': 0.4103}
+L3 Logistic regression {'f1': 0.9937, 'recall': 0.9986, 'precision': 0.9889, 'fpr': 0.0084}
+L3 MLP {'f1': 0.9868, 'recall': 0.9986, 'precision': 0.9753, 'fpr': 0.0189}
+L4 LightGBM {'f1': 0.7027, 'recall': 0.9919, 'precision': 0.5441, 'fpr': 0.6222}
+L4 Random forest {'f1': 0.7446, 'recall': 0.9861, 'precision': 0.5982, 'fpr': 0.4959}
+L4 Logistic regression {'f1': 0.9579, 'recall': 0.9872, 'precision': 0.9303, 'fpr': 0.0553}
+L4 MLP {'f1': 0.9374, 'recall': 0.9897, 'precision': 0.8903, 'fpr': 0.0913}
+L5 LightGBM {'f1': 0.6484, 'recall': 0.97, 'precision': 0.487, 'fpr': 0.765}
+L5 Random forest {'f1': 0.6908, 'recall': 0.9367, 'precision': 0.5472, 'fpr': 0.5803}
+L5 Logistic regression {'f1': 0.8285, 'recall': 0.9206, 'precision': 0.7531, 'fpr': 0.2259}
+L5 MLP {'f1': 0.7983, 'recall': 0.9368, 'precision': 0.6955, 'fpr': 0.307}
+evasion LightGBM {0: 1.0, 1: 0.8262915449006885, 2: 0.7950369012828769, 3: 0.13730249145574322, 4: 0.0, 5: 0.0} 0.9997028084600525
+evasion Random forest {0: 0.9999504680766754, 1: 0.8777056813116053, 2: 0.8386745257318342, 3: 0.3409282282431027, 4: 0.31304175541136264, 5: 0.2693050671157561} 0.9991579573034821
+evasion Logistic regression {0: 0.9999009361533508, 1: 0.9975729357570955, 2: 0.9753331021843579, 3: 0.7156372281935708, 4: 0.7691812373074447, 5: 0.7134082916439646} 0.9743424637178661
+evasion MLP {0: 0.9998514042300263, 1: 0.9986131061469117, 2: 0.9791470602803507, 3: 0.8653227004804597, 4: 0.8809252563277032, 5: 0.8724552974391996} 0.9525979493783744

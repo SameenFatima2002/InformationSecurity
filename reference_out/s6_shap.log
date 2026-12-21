@@ -1,0 +1,60 @@
+{
+ "shap_top": {
+  "URLSimilarityIndex": 7.871716360855104,
+  "LineOfCode": 1.4587909738118292,
+  "IsHTTPS": 0.9691906094706532,
+  "NoOfSubDomain": 0.21183058120778747,
+  "NoOfExternalRef": 0.01655744857121319,
+  "NoOfImage": 0.012819016331324705,
+  "LargestLineLength": 0.008008979742537375,
+  "LetterRatioInURL": 0.005968338642100938,
+  "NoOfCSS": 0.0007538058550731496,
+  "NoOfLettersInURL": 0.0007234111918451686
+ },
+ "shap_share_top": {
+  "URLSimilarityIndex": 0.7456504568750936,
+  "LineOfCode": 0.13818436872513162,
+  "IsHTTPS": 0.0918068420687275,
+  "NoOfSubDomain": 0.02006570897843492,
+  "NoOfExternalRef": 0.001568408784798977,
+  "NoOfImage": 0.0012142847818646773,
+  "LargestLineLength": 0.0007586527677526271,
+  "LetterRatioInURL": 0.0005653524887403849,
+  "NoOfCSS": 7.140446307561776e-05,
+  "NoOfLettersInURL": 6.852532039776261e-05
+ },
+ "share_top1": 0.7456504568750936,
+ "share_top3": 0.9756416676689527,
+ "perm_top": {
+  "URLSimilarityIndex": 3.050626309986466,
+  "LineOfCode": 1.5324369757661858,
+  "IsHTTPS": 1.2381904404080564,
+  "NoOfSubDomain": 0.19093185503133633,
+  "LargestLineLength": 6.43259932251709e-07,
+  "NoOfExternalRef": 8.587095046637426e-08,
+  "NoOfImage": 3.8440544121961204e-08,
+  "LetterRatioInURL": 7.459127907174262e-09
+ },
+ "perm_nonzero": 4,
+ "perm_nonzero_feats": [
+  "URLSimilarityIndex",
+  "LineOfCode",
+  "IsHTTPS",
+  "NoOfSubDomain"
+ ],
+ "rho_shap_gain": 0.9946876328091798,
+ "rho_shap_perm": 0.7546403699987354,
+ "rho_shap_eff": 0.48745158935828464,
+ "jaccard_mean": 1.0,
+ "jaccard_min": 1.0,
+ "directions": {
+  "URLSimilarityIndex": -0.8710727293481861,
+  "LineOfCode": -0.8529994632986581,
+  "IsHTTPS": -0.9848146399222748,
+  "NoOfSubDomain": -0.476255568680008,
+  "NoOfExternalRef": -0.6695981376270715,
+  "NoOfImage": -0.7067602416631221,
+  "LargestLineLength": -0.5312593562766827,
+  "LetterRatioInURL": 0.48785819520548185
+ }
+}

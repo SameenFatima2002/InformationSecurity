@@ -1,0 +1,58 @@
+{
+ "n": 235795,
+ "n_legit": 134850,
+ "n_phish": 100945,
+ "n_columns": 56,
+ "n_inputs": 51,
+ "missing": 0,
+ "dup_rows": 0,
+ "dup_urls": 425,
+ "dup_url_rows": 850,
+ "dup_conflict": 0,
+ "n_binary": 19,
+ "n_continuous": 32,
+ "n_log": 19,
+ "n_tld": 695,
+ "com_share": 47.733836595347654,
+ "tld_lt10": 408,
+ "tld_once": 152,
+ "iqr_median": 5.250323374117348,
+ "iqr_max_feat": "NoOfSubDomain",
+ "iqr_max": 24.338514387497614,
+ "iqr_NoOfEmptyRef": 16.491019741724802,
+ "dev_n": 188636,
+ "hold_n": 47159,
+ "dev_phish_pct": 42.810492164804174,
+ "hold_phish_pct": 42.810492164804174,
+ "url_overlap_dev_hold": 0,
+ "n_sig": 51,
+ "n_eff05": 21,
+ "top5_mi": [
+  "URLSimilarityIndex",
+  "LineOfCode",
+  "NoOfExternalRef",
+  "NoOfImage",
+  "NoOfSelfRef"
+ ],
+ "top5_rf": [
+  "URLSimilarityIndex",
+  "NoOfExternalRef",
+  "NoOfSelfRef",
+  "NoOfJS",
+  "LineOfCode"
+ ],
+ "n_corr_dropped": 5,
+ "compact_f1": {
+  "all": 1.0,
+  "top20_mi": 1.0,
+  "top20_rf": 1.0,
+  "rfe20": 1.0,
+  "corr_filtered": 1.0
+ },
+ "pca90": 26,
+ "pca95": 32,
+ "pc1": 28.08932012689111
+}
+[['URLSimilarityIndex', 0.9922135816533756, -0.9922135816533756], ['LineOfCode', 0.9805094492566199, -0.9805094492566199], ['NoOfExternalRef', 0.9760426947915428, -0.9760426947915428], ['NoOfImage', 0.9592690898227177, -0.9592690898227177], ['NoOfSelfRef', 0.9449129084250973, -0.9449129084250973], ['NoOfJS', 0.9416457603566211, -0.9416457603566211], ['NoOfCSS', 0.9151927169229646, -0.9151927169229646], ['HasSocialNet', 0.7842459013325113, -0.7842459013325113]]
+['URLLength', 'DomainLength', 'NoOfObfuscatedChar', 'NoOfLettersInURL', 'NoOfDegitsInURL', 'NoOfEqualsInURL', 'NoOfQMarkInURL', 'NoOfAmpersandInURL', 'NoOfOtherSpecialCharsInURL', 'LineOfCode', 'LargestLineLength', 'NoOfPopup', 'NoOfiFrame', 'NoOfImage', 'NoOfCSS', 'NoOfJS', 'NoOfSelfRef', 'NoOfEmptyRef', 'NoOfExternalRef']
+['DegitRatioInURL', 'NoOfLettersInURL', 'NoOfObfuscatedChar', 'TLDFreq', 'URLTitleMatchScore']
